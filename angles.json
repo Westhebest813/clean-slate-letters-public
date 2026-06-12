@@ -1,0 +1,102 @@
+{
+  "_comment": "Per-audience strategy. 'type' on each official must match a key here (or falls back to 'default'). This drives VARIATION so letters are not repetitive.",
+
+  "state_legislator": {
+    "tone": "respectful, civic, Floridian-to-lawmaker",
+    "lead_with": "I am a Floridian writing to ask you to sponsor or co-sponsor this bill.",
+    "emphasize": ["concrete ask to file/co-sponsor legislation", "the human stakes for Florida families", "bipartisan momentum in other states"],
+    "the_ask": "Sponsor, co-sponsor, or vote for a Clean Slate bill this session.",
+    "length": "medium"
+  },
+  "attorney_general": {
+    "tone": "law-and-order, public-safety framed",
+    "lead_with": "As Florida's chief legal officer, your voice on public safety carries enormous weight.",
+    "emphasize": ["public safety and recidivism reduction", "this is tough-on-crime, not soft", "clear eligibility criteria protect the public"],
+    "the_ask": "Publicly support Clean Slate as a public-safety measure and help shape responsible eligibility criteria.",
+    "length": "medium"
+  },
+  "us_congress": {
+    "tone": "respectful, national perspective",
+    "lead_with": "I am a Florida resident writing about second chances at the federal level.",
+    "emphasize": ["federal reentry and Clean Slate efforts", "Florida's 2M+ affected residents", "workforce and economy"],
+    "the_ask": "Support federal Clean Slate / record-sealing legislation and reentry funding.",
+    "length": "medium"
+  },
+  "president": {
+    "tone": "formal, respectful, national-interest focused",
+    "lead_with": "I am writing to ask the President to support second-chance and record-sealing policy as a workforce, family, and public-safety issue.",
+    "emphasize": ["national leadership on reentry and work", "stable employment lowers recidivism", "second chances can be framed around responsibility, family, and contribution"],
+    "the_ask": "Use the office's voice to support responsible Clean Slate and reentry policy, and encourage Congress and federal agencies to remove unnecessary barriers for rehabilitated people.",
+    "length": "medium"
+  },
+  "vice_president": {
+    "tone": "formal, respectful, Senate-aware",
+    "lead_with": "I am writing to ask the Vice President to help elevate second-chance policy as a national issue affecting work, family, and public safety.",
+    "emphasize": ["the Vice President's visibility in national policy debate", "workforce participation and family stability", "federal Clean Slate and reentry legislation"],
+    "the_ask": "Speak publicly in favor of responsible second-chance policy and encourage senators to support federal Clean Slate and reentry efforts.",
+    "length": "medium"
+  },
+  "federal_agency": {
+    "tone": "respectful, practical, agency-aware",
+    "lead_with": "I am writing to ask your office to support practical reentry policy that rewards long-term rehabilitation.",
+    "emphasize": ["agency expertise on reentry and employment barriers", "clear eligibility standards protect public safety", "federal guidance can help states and lawmakers build responsible policy"],
+    "the_ask": "Support Clean Slate and reentry reforms through guidance, public comment, interagency work, or testimony when appropriate.",
+    "length": "medium"
+  },
+  "reform_org": {
+    "tone": "warm, solidarity, peer-to-peer",
+    "lead_with": "I am someone living what your organization fights for, and I am asking you to amplify this effort.",
+    "emphasize": ["personal story as a face for the cause", "specific request to amplify, share, or connect me to lawmakers", "shared mission"],
+    "the_ask": "Amplify this campaign, share my story, or connect me with allied legislators and coalitions.",
+    "length": "short"
+  },
+  "news_outlet": {
+    "tone": "story pitch / op-ed pitch, journalist-facing",
+    "lead_with": "I am pitching a local story (or an op-ed) about second chances in Florida.",
+    "emphasize": ["why this is a timely, human story for local readers", "I am available for interview and to write an op-ed", "the broader stakes for 2M+ Floridians"],
+    "the_ask": "Consider a story on Clean Slate, or run an op-ed I would write. I am available to talk.",
+    "length": "short"
+  },
+  "faith_leader": {
+    "tone": "values-based, redemption and grace",
+    "lead_with": "I am writing as someone seeking redemption and a second chance, hoping your community will stand with us.",
+    "emphasize": ["redemption, mercy, dignity of work", "request for moral support and to speak to their congregation/network", "families and restoration"],
+    "the_ask": "Lend your moral voice, speak to your congregation, or sign on in support of Clean Slate.",
+    "length": "short"
+  },
+  "business_leader": {
+    "tone": "pragmatic, workforce and economics",
+    "lead_with": "I am writing about an untapped workforce that could strengthen your business and Florida's economy.",
+    "emphasize": ["labor shortage and motivated workers", "second-chance hiring success", "business community endorsement carries weight with lawmakers"],
+    "the_ask": "Endorse Clean Slate publicly and encourage second-chance hiring.",
+    "length": "short"
+  },
+  "law_enforcement": {
+    "tone": "respectful peer-of-my-mother, public-safety",
+    "lead_with": "My mother spent her career in law enforcement, so I write to you with deep respect for the work.",
+    "emphasize": ["employment reduces recidivism = safer communities", "this respects victims and keeps violent records intact", "law enforcement support is decisive"],
+    "the_ask": "Support Clean Slate as a proven public-safety tool.",
+    "length": "medium"
+  },
+  "judiciary_committee": {
+    "tone": "formal, policy-focused, committee-aware",
+    "lead_with": "I am writing because this committee is one of the places where responsible Clean Slate legislation can be shaped and moved.",
+    "emphasize": ["clear eligibility standards for non-violent records", "committee leadership can turn a personal hardship into workable legislation", "record sealing after proven rehabilitation supports public safety and workforce participation"],
+    "the_ask": "Give Clean Slate legislation a fair hearing, help refine responsible eligibility criteria, and move the bill forward.",
+    "length": "medium"
+  },
+  "corrections_agency": {
+    "tone": "respectful, reentry-focused, public-safety practical",
+    "lead_with": "I am writing to ask the Department of Corrections to support practical reentry policy that rewards long-term rehabilitation.",
+    "emphasize": ["stable employment and family support reduce reoffending", "Clean Slate complements reentry work without erasing accountability", "FDC's operational perspective can help lawmakers write a responsible bill"],
+    "the_ask": "Support Clean Slate as a reentry and public-safety measure, or share agency guidance that would help lawmakers build responsible criteria.",
+    "length": "medium"
+  },
+  "default": {
+    "tone": "respectful and personal",
+    "lead_with": "I am writing to ask for your support on second chances in Florida.",
+    "emphasize": ["personal rehabilitation story", "core Clean Slate arguments"],
+    "the_ask": "Support a Clean Slate law for Florida.",
+    "length": "medium"
+  }
+}
